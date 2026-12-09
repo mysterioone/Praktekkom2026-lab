@@ -1,4 +1,4 @@
-# JejaRing - Kelompok 0
+# JejaRing - Kelompok Setengah Petit Planet
 
 Situs jaringan profil profesional sederhana untuk Praktikum Teknologi Komputer, Informatika UKDW.
 Proyek latihan, bukan layanan resmi.
